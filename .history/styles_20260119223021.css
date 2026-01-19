@@ -1,0 +1,80 @@
+/* GLOBAL */
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(247, 237, 214);
+}
+
+/* HEADER */
+.header{
+    display: flex;
+    height: 80px;
+}
+
+.logo{
+    margin: auto;
+    color: red;
+}
+
+/* CONTENT */
+.content{
+    width: 100%;
+}
+
+/* FLEX CONTAINER */
+.all_content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 2rem;
+    justify-content: center;
+}
+
+/* CARD */
+.coctail_grid{
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    background: rgb(244, 175, 144);
+    width: calc(25% - 20px); /* 4 per row */
+    min-width: 260px;
+    padding: 1rem;
+    border-radius: 12px;
+}
+
+/* IMAGE */
+.image img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* TEXT */
+.title h2{
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+.desc p{
+    margin: 0.25rem 0;
+    word-wrap: break-word;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px){
+    .coctail_grid{
+        width: calc(33.33% - 20px);
+    }
+}
+
+@media (max-width: 900px){
+    .coctail_grid{
+        width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 500px){
+    .coctail_grid{
+        width: 100%;
+    }
+}
